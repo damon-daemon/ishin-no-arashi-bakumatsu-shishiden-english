@@ -300,7 +300,9 @@ STAFF:8015c028	-
 STAFF:8015c038	-
 STAFF:8015c044	Scenario
 STAFF:8015c050	Staff
-STAFF:8015c074	Sakamoto Ryōma
+# STAFF:8015c074 is drawn off-screen before the ending song so that CG/KANJI.FNT is loaded: it must keep its kanji.
+# In English the font was read during the song (CD audio), the music stopped and the roll hung at the end (issue #5).
+STAFF:8015c074	-
 WAR:8015b858	Ugh, my armour saved me...
 WAR:8015b874	Your armour was destroyed!
 WAR:8015b88c	Heh, too slow.

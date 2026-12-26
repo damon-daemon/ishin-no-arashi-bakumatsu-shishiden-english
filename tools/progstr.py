@@ -89,6 +89,10 @@ def resident(clean_prog):
 # descriptions: box of 10 full-width characters.
 # Code words changed for English layout: (tag, vaddr, clean word, new word)
 LAYOUT = [
+    # STAFF credits roll (0x8015c92c): a line with no kanji / kana byte was taken for a control line ("!" and "@")
+    # and skipped, so the English roles and companies never showed. Any other first character now prints
+    # (bne 0x8015cab0 -> 0x8015ca80). STAFF:8015c074 must stay Japanese (see tl/progstr/28).
+    ('STAFF', 0x8015caa0, 0x14620003, 0x1462fff7),
     # SCOM fencing name plates (0x80160270: window 92 px, left at x 21, right at x 216): 120 px, the right
     # one at x 188, for English full names (128 of 599 are wider than 84 px). Centring: vwf.plates.
     ('SCOM', 0x80160278, 0x2405005c, 0x24050078),
